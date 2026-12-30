@@ -22,4 +22,4 @@
 ### 🛠️ Core Competencies & Standards
 - **Sectors:** Data Centres (DRUPS), Healthcare MEP, Commercial & Hospitality, Infrastructure
 - **Standards & Codes:** `IEC` `NFPA` `ASHRAE` `FGI` `CDC` `IEEE` `ISO 9001/14001/45001`
-- **Tools:** `Primavera P6` `AutoCAD` `Revit` `DIALux` `MS Project`
+- **Tools:** `Primavera P6` `AutoCAD` `Revit`
